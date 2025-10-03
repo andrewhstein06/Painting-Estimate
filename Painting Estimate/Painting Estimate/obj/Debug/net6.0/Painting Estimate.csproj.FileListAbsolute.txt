@@ -1,0 +1,15 @@
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Painting Estimate\Painting Estimate\bin\Debug\net6.0\Painting Estimate.exe
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Painting Estimate\Painting Estimate\bin\Debug\net6.0\Painting Estimate.deps.json
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Painting Estimate\Painting Estimate\bin\Debug\net6.0\Painting Estimate.runtimeconfig.json
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Painting Estimate\Painting Estimate\bin\Debug\net6.0\Painting Estimate.dll
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Painting Estimate\Painting Estimate\bin\Debug\net6.0\Painting Estimate.pdb
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Painting Estimate\Painting Estimate\obj\Debug\net6.0\Painting Estimate.csproj.AssemblyReference.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Painting Estimate\Painting Estimate\obj\Debug\net6.0\Painting Estimate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Painting Estimate\Painting Estimate\obj\Debug\net6.0\Painting Estimate.AssemblyInfoInputs.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Painting Estimate\Painting Estimate\obj\Debug\net6.0\Painting Estimate.AssemblyInfo.cs
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Painting Estimate\Painting Estimate\obj\Debug\net6.0\Painting Estimate.csproj.CoreCompileInputs.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Painting Estimate\Painting Estimate\obj\Debug\net6.0\Painting Estimate.dll
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Painting Estimate\Painting Estimate\obj\Debug\net6.0\refint\Painting Estimate.dll
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Painting Estimate\Painting Estimate\obj\Debug\net6.0\Painting Estimate.pdb
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Painting Estimate\Painting Estimate\obj\Debug\net6.0\Painting Estimate.genruntimeconfig.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\Painting Estimate\Painting Estimate\obj\Debug\net6.0\ref\Painting Estimate.dll
